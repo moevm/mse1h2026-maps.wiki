@@ -12,6 +12,8 @@
 - [Backend](Backend)
 - [Collector](Collector)
 - [Graph Builder](Graph-Builder)
+- [Fronend](Fronend)
+- [Neo4j](Neo4j)
 - [Docker](Docker)
 
 ## Руководство пользователя
